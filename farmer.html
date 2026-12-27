@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Farmer Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+    <h2>🌾 Farmer System</h2>
+    <div class="menu">
+        <a href="index.html">Home</a>
+        <a href="register.html">Farmer Registration</a>
+        <a href="slot.html">Slot Booking</a>
+        <a href="center.html">Procurement Center</a>
+        <a href="queue.html">Live Queue</a>
+        <a href="notification.html">Notifications</a>
+        <a href="farmer.html">Farmer Dashboard</a>
+        <a href="admin.html">Admin Dashboard</a>
+    </div>
+</div>
+
+<!-- Dashboard Section -->
+<div class="dashboard-container">
+    <h2>Farmer Dashboard</h2>
+
+    <div class="dashboard-card">
+        <h3>Name</h3>
+        <p id="farmerName">Farmer Name</p>
+    </div>
+
+    <div class="dashboard-card">
+        <h3>Booked Slot</h3>
+        <p>12 July, 11:00 AM</p>
+    </div>
+
+    <div class="dashboard-card">
+        <h3>Status</h3>
+        <p>Approved</p>
+    </div>
+
+    <div class="dashboard-card">
+        <h3>Queue Number</h3>
+        <p>40</p>
+    </div>
+
+</div>
+<script>
+const farmerData = JSON.parse(localStorage.getItem("farmerData"));
+
+if (farmerData) {
+    document.getElementById("farmerName").textContent = farmerData.name;
+}
+</script>
+
+</body>
+</html>
+
+</body>
+</html>
