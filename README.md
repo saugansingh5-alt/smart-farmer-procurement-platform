@@ -4,7 +4,6 @@
 
 <img src="Screenshot%202026-12-28%20140759.png"
      width="75%"
-     height="180"
      alt="Smart Farmer Procurement Platform Banner">
 
 # 🌾 SMART FARMER PROCUREMENT PLATFORM
