@@ -3,7 +3,7 @@
 <div align="center">
 
 <img src="Screenshot%202026-12-28%20140759.png"
-     width="100%"
+     width="75%"
      alt="Smart Farmer Procurement Platform Banner">
 
 # 🌾 SMART FARMER PROCUREMENT PLATFORM
