@@ -12,10 +12,6 @@
 
 </div>
 
-# 🌾 SMART FARMER PROCUREMENT PLATFORM
-
----
-
 ## 📌 About The Project
 
 Smart Farmer Procurement Platform is a digital agriculture solution designed to make agricultural procurement easier, faster, and more transparent for farmers.
@@ -58,41 +54,35 @@ Through this platform, farmers can explore registration, slot booking, queue inf
 
 ## 🛠️ Technology Stack
 
-### Frontend
+### 🎨 Frontend
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js" />
+</p>
 
-\<p align="left"> \<img src="[https://skillicons.dev/icons?i=html,css,js](https://skillicons.dev/icons?i=html,css,js)" /> \</p>
+### ⚙️ Backend
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
 
-- HTML5
-- CSS3
-- JavaScript
+### 🗄️ Database
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb" />
+</p>
 
-### Backend
+### 💻 Development Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github" />
+</p>
 
-\<p align="left">
-\<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" />
-\</p>
+---
 
-- Node.js
-- Express.js
 
-### Database
 
-\<p align="left">
-\<img src="[https://skillicons.dev/icons?i=mongodb](https://skillicons.dev/icons?i=mongodb)" />
-\</p>
 
-- MongoDB
-- Mongoose
 
-### Development Tools
 
-\<p align="left">
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
-\</p>
 
-- Git
-- GitHub
-- Visual Studio Code
+
 
 ## 🖥️ Project Modules
 
