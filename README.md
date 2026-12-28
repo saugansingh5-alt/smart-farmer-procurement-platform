@@ -1,22 +1,18 @@
 
 
-\<div align="center">
+<div align="center">
 
-\<img src="assets/smart-farmer-logo.png" width="180" alt="Smart Farmer Logo">
+<img src="Screenshot%202026-12-28%20140759.png"
+     width="100%"
+     alt="Smart Farmer Procurement Platform Banner">
 
 # 🌾 SMART FARMER PROCUREMENT PLATFORM
 
 ### Smart Procurement & Queue Management Platform for Farmers
 
-**Empowering Farmers Through Digital Agriculture**
+</div>
 
-
-\
-
-
-[Project Repository](https://github.com/saugansingh5-alt/smart-farmer-procurement-platform)
-
-\</div>
+# 🌾 SMART FARMER PROCUREMENT PLATFORM
 
 ---
 
